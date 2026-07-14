@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "decision_id": "DEC-unknown",
+  "experiment_id": "EXP-unknown",
+  "asset_id": "CPY-unknown",
+  "channel": "unknown",
+  "format_spec_source": null,
+  "format_spec_verified_at": null,
+  "primary_outcome": "unknown",
+  "variants": [
+    {
+      "variant_id": "VAR-control",
+      "role": "control",
+      "status": "draft",
+      "angle_id": null,
+      "hypothesis": "Current control establishes the comparison baseline.",
+      "primary_dimension": "control",
+      "changed_fields": [],
+      "held_constant": ["audience", "offer", "price", "terms", "destination", "measurement"],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "qualifiers": [],
+      "destination": null,
+      "approval": null
+    },
+    {
+      "variant_id": "VAR-treatment",
+      "role": "treatment",
+      "status": "draft",
+      "angle_id": null,
+      "hypothesis": null,
+      "primary_dimension": null,
+      "changed_fields": [],
+      "held_constant": ["audience", "offer", "price", "terms", "destination", "measurement"],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "qualifiers": [],
+      "destination": null,
+      "approval": null
+    }
+  ]
+}
+

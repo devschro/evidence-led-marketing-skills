@@ -1,0 +1,80 @@
+schema_version: "1.0"
+status: "draft"
+brief_id: null
+decision_id: null
+as_of: null
+geography: null
+jurisdiction: null
+language: null
+owner: null
+reviewers: []
+deadline: null
+mode: null
+channel: null
+format: null
+placement: null
+funnel_stage: null
+evidence_mode: "provisional"
+business_context:
+  product_fact_ids: []
+  strategy_decision_ids: []
+  objective: null
+  commercial_metric: null
+  product_mechanism: null
+  quality_horizon: null
+  guardrails: []
+  constraints: []
+audience:
+  segment: null
+  role: null
+  buying_or_use_occasion: null
+  job: null
+  awareness_state: null
+  current_behavior_or_alternative: null
+  current_belief: null
+  desired_belief: null
+  customer_language_evidence_ids: []
+  observed_objections: []
+journey:
+  traffic_or_entry_source: null
+  prior_message: null
+  next_step: null
+  desired_action: null
+  cta: null
+  action_reality: null
+offer:
+  name: null
+  price: null
+  billing_and_renewal_terms: null
+  eligibility: null
+  availability: null
+  fulfillment_or_time_to_value: null
+  cancellation_or_refund_terms: null
+  offer_evidence_ids: []
+claims:
+  approved_claim_ids: []
+  qualified_claim_ids: []
+  test_only_claim_ids: []
+  prohibited_claim_ids: []
+proof:
+  evidence_ids: []
+  missing_proof: []
+voice:
+  profile_path: "voice-profile.md"
+  approved_examples_path: "approved-voice-examples.jsonl"
+  required_traits: []
+  prohibited_traits: []
+channel_constraints:
+  field_limits_source: null
+  field_limits_verified_at: null
+  accessibility: []
+  compliance: []
+  required_disclosures: []
+approvals:
+  legal_or_regulatory: false
+  product_or_offer_owner: false
+  brand: false
+  send_or_publish: false
+unknowns_that_block_release: []
+assumptions_allowed_for_drafting: []
+

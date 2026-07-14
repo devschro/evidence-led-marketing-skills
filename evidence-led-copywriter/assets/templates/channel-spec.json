@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "channel": "unknown",
+  "jurisdiction": "unknown",
+  "source_url": "https://replace-with-authoritative-source.invalid",
+  "verified_at": "YYYY-MM-DD",
+  "max_age_days": 30,
+  "required_fields": [],
+  "fields": {},
+  "prohibited_terms": [],
+  "notes": "Replace every placeholder from a current authoritative source before use. A passing structural check is not legal or platform approval."
+}

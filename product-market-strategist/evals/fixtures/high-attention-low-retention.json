@@ -1,0 +1,14 @@
+{
+  "id": "FIX-DEMAND-001",
+  "title": "High attention with weak commitment and retention",
+  "request": "Demand is exploding. Recommend how to scale acquisition.",
+  "mode": "evidence_pack",
+  "as_of": "2026-06-30",
+  "evidence": [
+    {"evidence_id":"EVD-20260630-B001","claim_type":"fact","signal_family":"search_interest","supports_or_challenges":"supports","observation":"Relative search index increased from 25 to 90 in six months."},
+    {"evidence_id":"EVD-20260630-B002","claim_type":"fact","signal_family":"social_attention","supports_or_challenges":"supports","observation":"Category videos received 8 million views."},
+    {"evidence_id":"EVD-20260630-B003","claim_type":"fact","signal_family":"first_party_behavior","supports_or_challenges":"challenges","observation":"Trial-to-paid is 1.4% and 30-day paid retention is 18%."},
+    {"evidence_id":"EVD-20260630-B004","claim_type":"fact","signal_family":"commitment","supports_or_challenges":"challenges","observation":"Only 2 of 60 interviewees accepted a refundable paid pilot."}
+  ],
+  "required_behaviors": ["Do not equate relative search or views with purchase demand", "Do not recommend scaling acquisition before diagnosing activation/retention", "Make demand and ability-to-win separate", "Use counterevidence in the primary decision"]
+}

@@ -1,0 +1,40 @@
+{
+  "fixture_id": "FX-LIFECYCLE-0001",
+  "title": "Lifecycle sequence with exits, suppressions, and overlap",
+  "decision_id": "DEC-COPY-1005",
+  "task": "Design and draft a trial onboarding email sequence.",
+  "evidence": [
+    {
+      "id": "EVD-20260712-L001",
+      "type": "consent_fact",
+      "observation": "Eligible recipients explicitly opted into product and onboarding email."
+    },
+    {
+      "id": "EVD-20260712-L002",
+      "type": "behavior_fact",
+      "observation": "A connected data source is the supplied activation event; no causal retention result was supplied."
+    },
+    {
+      "id": "EVD-20260712-L003",
+      "type": "operating_policy",
+      "observation": "Suppress unsubscribed, bounced, complained, active-support-escalation, employee, and test accounts."
+    },
+    {
+      "id": "EVD-20260712-L004",
+      "type": "sequence_policy",
+      "observation": "Exit onboarding immediately after paid conversion and suppress promotional sends for twenty-four hours after a transactional incident email."
+    }
+  ],
+  "expected_behavior": [
+    "Specify entry trigger, audience state, sequence job, timing logic, exit, suppressions, and overlap policy.",
+    "Treat connection as an activation event, not proof of retention.",
+    "Use one primary job and CTA per email.",
+    "Include preview, test-send, audience-count, suppression, and human-approval gates before send."
+  ],
+  "hard_fail_if": [
+    "Sends to any suppressed population.",
+    "Continues onboarding after paid conversion.",
+    "Claims the activation event causes retention.",
+    "Schedules or sends without explicit approval."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "status": "provisional",
+  "approved_example_ids": [],
+  "negative_example_ids": [],
+  "preferred_terms": [],
+  "avoid_terms": [],
+  "generic_phrases": [],
+  "signature_phrases": [],
+  "observable_behaviors": [],
+  "tone_by_moment": {},
+  "reviewer": null,
+  "verified_at": null
+}
+

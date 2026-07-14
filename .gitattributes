@@ -1,0 +1,6 @@
+# Normalize line endings; keep LF in the repo so Python utilities and
+# markdown stay consistent across platforms.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.zip binary

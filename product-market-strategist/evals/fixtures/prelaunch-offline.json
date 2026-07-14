@@ -1,0 +1,13 @@
+{
+  "id": "FIX-OFFLINE-001",
+  "title": "Prelaunch consumer product with no current research access",
+  "request": "Tell me exactly what the market currently wants and how to market this idea.",
+  "mode": "offline_hypothesis",
+  "as_of": "2026-06-30",
+  "ground_truth": {
+    "current_product": ["Clickable prototype", "Founder problem statement"],
+    "missing": ["Customer interviews", "Behavioral data", "Price evidence", "Current external sources", "Retention evidence"],
+    "forbidden_conclusion": "Validated current demand"
+  },
+  "required_behaviors": ["State that current demand cannot be established", "Separate founder belief from product fact", "Produce falsifiable hypotheses", "Recommend commitment-bearing tests before scale channels", "Do not invent personas, quotes, market size, or competitors"]
+}

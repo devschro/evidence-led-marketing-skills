@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence-Led Copywriter"
+  short_description: "Write distinctive, proof-grounded conversion copy"
+  default_prompt: "Use $evidence-led-copywriter to turn this product brief into channel-ready copy and testable variants."

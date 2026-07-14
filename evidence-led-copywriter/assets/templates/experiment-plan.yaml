@@ -1,0 +1,66 @@
+schema_version: "1.0"
+experiment_id: null
+decision_id: null
+status: "planned"
+owner: null
+reviewer: null
+start_date: null
+review_date: null
+decision:
+  question: null
+  action_if_supported: null
+  action_if_not_supported: null
+hypothesis:
+  audience: null
+  occasion: null
+  intervention: null
+  mechanism: null
+  expected_outcome: null
+  evidence_ids: []
+design:
+  method: null
+  unit_of_randomization: null
+  unit_of_analysis: null
+  eligibility: null
+  exclusions: []
+  control_variant_id: null
+  treatment_variant_ids: []
+  fields_changed: []
+  fields_held_constant: []
+  allocation: null
+metrics:
+  primary:
+    name: null
+    definition: null
+    baseline: null
+    mde_or_decision_threshold: null
+  secondary: []
+  quality: []
+  guardrails: []
+statistics:
+  alpha: null
+  power: null
+  sample_size_per_variant: null
+  sample_size_method: null
+  multiplicity_plan: null
+  sequential_method: "fixed_horizon"
+timing:
+  minimum_duration_days: null
+  buying_or_retention_cycle_covered: null
+  quality_horizon_days: null
+  maximum_duration_days: null
+economics:
+  spend_or_exposure_cap: null
+  contribution_metric: null
+data_quality_checks:
+  - "assignment_integrity"
+  - "sample_ratio_mismatch"
+  - "missing_events"
+  - "duplicates"
+  - "bots"
+  - "contamination"
+stop_rules: []
+scale_rule: null
+rollback_rule: null
+limitations: []
+frozen_before_launch: false

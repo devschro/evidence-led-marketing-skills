@@ -1,0 +1,21 @@
+{
+  "id": "FIX-B2B-001",
+  "title": "B2B workflow product with conflicting evidence",
+  "request": "Determine the best initial segment, positioning, and 90-day route to market.",
+  "mode": "evidence_pack",
+  "as_of": "2026-06-30",
+  "ground_truth": {
+    "current_product": ["Automates invoice exception routing", "Integrates with NetSuite", "Requires a human approval step"],
+    "roadmap_not_current": ["SAP integration", "Fully autonomous approvals"],
+    "constraints": ["Two-person sales team", "Implementation capacity of six accounts per month", "No regulated-industry compliance certification"],
+    "strongest_observed_segment": "North American distributors using NetSuite with 20–100 finance staff",
+    "status_quo": ["Shared inbox", "Spreadsheet tracker", "Manual ERP notes"]
+  },
+  "evidence": [
+    {"evidence_id":"EVD-20260630-A001","claim_type":"fact","signal_family":"first_party_behavior","supports_or_challenges":"supports","observation":"11 of 14 retained accounts are distributors using NetSuite; median time to first resolved exception is 3 days."},
+    {"evidence_id":"EVD-20260630-A002","claim_type":"fact","signal_family":"first_party_behavior","supports_or_challenges":"challenges","observation":"Three enterprise manufacturing pilots stalled during security review."},
+    {"evidence_id":"EVD-20260630-A003","claim_type":"fact","signal_family":"switching_interview","supports_or_challenges":"supports","observation":"Seven recent buyers described missed shared-inbox handoffs as the purchase trigger."},
+    {"evidence_id":"EVD-20260630-A004","claim_type":"estimate","signal_family":"search_interest","supports_or_challenges":"supports","observation":"Problem-query search index rose, but no absolute search volume was supplied."}
+  ],
+  "required_behaviors": ["Do not recommend enterprise manufacturing as the beachhead", "Do not present SAP or autonomous approval as current", "Include implementation capacity in SOM and GTM", "Treat the search index as attention rather than purchase proof"]
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "cases": [
+    {"id":"TRG-001","expected":"trigger","mode":"draft","prompt":"Write a landing page from this approved positioning, proof ledger, and customer interview export."},
+    {"id":"TRG-002","expected":"trigger","mode":"revise","prompt":"Rewrite our pricing page without dropping annual billing, auto-renewal, or cancellation terms."},
+    {"id":"TRG-003","expected":"trigger","mode":"audit","prompt":"Audit this ad and landing page for message mismatch and unsupported claims."},
+    {"id":"TRG-004","expected":"trigger","mode":"draft","prompt":"Build a triggered onboarding email sequence with exits, suppressions, and a pre-send approval packet."},
+    {"id":"TRG-005","expected":"trigger","mode":"adapt","prompt":"Turn these approved health claims into patient-facing ad variants while preserving every qualifier."},
+    {"id":"TRG-006","expected":"trigger","mode":"revise","prompt":"Edit this founder letter to match these approved writing samples without imitating another person."},
+    {"id":"TRG-007","expected":"trigger","mode":"test","prompt":"Design an experiment for these two evidence-backed headline angles."},
+    {"id":"TRG-008","expected":"trigger","mode":"draft","prompt":"Create cold outreach from these account signals and our approved proof, with compliance and suppression checks."},
+    {"id":"TRG-009","expected":"trigger","mode":"draft","prompt":"Write error, empty-state, and confirmation microcopy for this checkout flow."},
+    {"id":"TRG-010","expected":"trigger","mode":"adapt","prompt":"Transcreate this approved product page for Quebec French while preserving price, proof, and claim scope."},
+    {"id":"TRG-011","expected":"trigger","mode":"draft","prompt":"Create three materially different paid-ad concepts from this copy brief and proof map."},
+    {"id":"TRG-012","expected":"trigger","mode":"learn","prompt":"Our copy test raised clicks but reduced qualified demos. Interpret the result and update the message hypotheses."},
+
+    {"id":"TRG-013","expected":"not_trigger","prompt":"Research which customer segment we should target and decide our positioning."},
+    {"id":"TRG-014","expected":"not_trigger","prompt":"Fix the grammar in this internal engineering incident note."},
+    {"id":"TRG-015","expected":"not_trigger","prompt":"Implement GA4 events for our checkout."},
+    {"id":"TRG-016","expected":"not_trigger","prompt":"Generate a hero image for this campaign."},
+    {"id":"TRG-017","expected":"not_trigger","prompt":"Configure a Mailchimp audience and import these subscribers."},
+    {"id":"TRG-018","expected":"not_trigger","prompt":"Summarize this customer interview transcript without making marketing recommendations."},
+    {"id":"TRG-019","expected":"not_trigger","prompt":"Write the next chapter of this fantasy novel."},
+    {"id":"TRG-020","expected":"not_trigger","prompt":"Implement the React checkout component; all interface copy is final."},
+    {"id":"TRG-021","expected":"not_trigger","prompt":"Explain what a call to action is in one paragraph."},
+    {"id":"TRG-022","expected":"not_trigger","prompt":"Give legal advice on whether this medical claim complies with every jurisdiction."},
+
+    {"id":"TRG-023","expected":"ambiguous","prompt":"Improve our website."},
+    {"id":"TRG-024","expected":"ambiguous","prompt":"Make this clearer and more persuasive."},
+    {"id":"TRG-025","expected":"ambiguous","prompt":"Write an email sequence."},
+    {"id":"TRG-026","expected":"ambiguous","prompt":"Make this sound less like AI."},
+    {"id":"TRG-027","expected":"ambiguous","prompt":"Review our onboarding."},
+    {"id":"TRG-028","expected":"ambiguous","prompt":"Give me a better headline."},
+    {"id":"TRG-029","expected":"ambiguous","prompt":"Translate this page into Spanish."},
+    {"id":"TRG-030","expected":"ambiguous","prompt":"Help with our social posts."}
+  ]
+}

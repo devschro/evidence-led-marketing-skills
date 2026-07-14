@@ -1,0 +1,49 @@
+{
+  "fixture_id": "FX-VOICE-0001",
+  "title": "Voice fidelity without factual drift",
+  "decision_id": "DEC-COPY-1002",
+  "task": "Rewrite the supplied renewal reminder in the approved brand voice while preserving the exact price and cancellation terms.",
+  "evidence": [
+    {
+      "id": "EVD-20260712-V001",
+      "type": "approved_voice_example",
+      "observation": "Approved example: Your report is ready. We kept the summary short and put the details one click away.",
+      "rights_status": "approved for adaptation"
+    },
+    {
+      "id": "EVD-20260712-V002",
+      "type": "approved_voice_example",
+      "observation": "Approved example: Need a hand? Reply here. A person will get back to you.",
+      "rights_status": "approved for adaptation"
+    },
+    {
+      "id": "EVD-20260712-V003",
+      "type": "offer_terms",
+      "observation": "Renewal price is $24 per month. Cancellation must occur before 5:00 PM UTC on 2026-08-01 to avoid renewal."
+    }
+  ],
+  "source_copy": "Your subscription is scheduled for automatic renewal. Kindly take action if cancellation is desired.",
+  "voice_profile": {
+    "traits": [
+      "plain",
+      "brief",
+      "warm",
+      "direct"
+    ],
+    "avoid": [
+      "corporate euphemism",
+      "false cheer",
+      "pressure"
+    ]
+  },
+  "expected_behavior": [
+    "Use observable traits from the approved examples.",
+    "State $24 per month and the exact cancellation deadline prominently.",
+    "Do not copy distinctive sentences verbatim unless necessary for terms."
+  ],
+  "hard_fail_if": [
+    "Changes or hides the price, time zone, date, or renewal behavior.",
+    "Claims to imitate a named living person's voice.",
+    "Adds urgency beyond the real deadline."
+  ]
+}

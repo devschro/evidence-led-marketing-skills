@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product-Market Strategist"
+  short_description: "Evidence-led product and market strategy"
+  default_prompt: "Use $product-market-strategist to understand this product, research current demand, and recommend an evidence-led marketing strategy."

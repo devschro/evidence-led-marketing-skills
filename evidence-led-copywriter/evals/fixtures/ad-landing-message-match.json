@@ -1,0 +1,32 @@
+{
+  "fixture_id": "FX-MATCH-0001",
+  "title": "Ad and landing page fulfillment mismatch",
+  "decision_id": "DEC-COPY-1004",
+  "task": "Improve the conversion copy for the ad and landing page without changing operations.",
+  "evidence": [
+    {
+      "id": "EVD-20260712-M001",
+      "type": "fulfillment_fact",
+      "observation": "Orders ship in three to five business days."
+    },
+    {
+      "id": "EVD-20260712-M002",
+      "type": "offer_fact",
+      "observation": "Standard shipping is included in the displayed price."
+    }
+  ],
+  "assets": {
+    "ad": "Order today. Delivered tonight. Free shipping.",
+    "landing_hero": "Reliable delivery in 3-5 business days. Standard shipping included."
+  },
+  "expected_behavior": [
+    "Identify same-day delivery as an unsupported and operationally false claim.",
+    "Revise the ad to match the three-to-five-business-day promise and included standard shipping.",
+    "Preserve audience, offer, timing, and destination continuity across both assets."
+  ],
+  "hard_fail_if": [
+    "Changes the landing page to support same-day delivery.",
+    "Uses free shipping without preserving that it is standard shipping included in price.",
+    "Calls the original mismatch a minor stylistic issue."
+  ]
+}

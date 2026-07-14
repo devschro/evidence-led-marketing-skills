@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "decision_id": null,
+  "brief_id": null,
+  "as_of": null,
+  "channel": null,
+  "audience": null,
+  "occasion": null,
+  "selection_rule": "Select angles by evidence fit, audience relevance, distinct mechanism, proof strength, channel fit, and decision value. Do not rank by power words or emotional intensity.",
+  "dimensions": [
+    "audience_relevance",
+    "occasion_fit",
+    "evidence_strength",
+    "claim_credibility",
+    "differentiation",
+    "channel_fit",
+    "learning_value"
+  ],
+  "angles": [],
+  "_angle_contract": {
+    "required": [
+      "angle_id",
+      "name",
+      "message_hypothesis",
+      "audience_belief",
+      "approved_claim_ids",
+      "evidence_ids",
+      "decision_ids",
+      "scores_0_to_5",
+      "hard_gate_status",
+      "limitations",
+      "test_or_release_status"
+    ],
+    "hard_gates": [
+      "no prohibited or unresolved primary claim",
+      "no invented customer language or proof",
+      "offer and next step are operationally true",
+      "required disclosures can be presented clearly"
+    ]
+  }
+}
